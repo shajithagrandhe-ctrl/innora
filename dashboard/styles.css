@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face{font-family:Inter;src:url('../dist/assets/Inter_400Regular.ttf')}
+@font-face{font-family:Inter;src:url('../dist/assets/Inter_700Bold.ttf');font-weight:700}
+html,body,#root{margin:0;min-height:100%;width:100%}
+.cb{font-family:Inter,ui-sans-serif,system-ui,sans-serif}
+@media(prefers-reduced-motion:reduce){
+  .cb *,.cb *::before,.cb *::after{animation:none!important;transition:none!important}
+}

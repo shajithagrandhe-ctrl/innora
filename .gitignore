@@ -1,0 +1,6 @@
+node_modules/
+tests/dashboard-*.png
+.openai/
+.env
+.env.*
+*.log

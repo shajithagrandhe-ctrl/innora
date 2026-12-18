@@ -1,0 +1,1 @@
+self.INNORA_DASHBOARD_ASSETS=["dashboard/index.html","dashboard/assets/drag-measure-C_MnwTSN.js","dashboard/assets/index--Q9rMWCg.js","dashboard/assets/index-D6bwfdhw.css","dashboard/assets/Inter_400Regular-C_F0_eS_.ttf","dashboard/assets/Inter_700Bold-CGGXExDp.ttf","dashboard/assets/layout-fetched-NrNjGtyt.js","dashboard/assets/measure-DY_iAjwq.js"];
